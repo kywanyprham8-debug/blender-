@@ -10,30 +10,9 @@ Whether you are a beginner, artist, animator, or professional designer, Blender 
 **Create. Animate. Render. Imagine.**
 ______________________________________________________________
 
-download:
-<a href="https://www.blender.org/download/"
-   target="_blank"
-   style="
-     display:inline-flex;
-     align-items:center;
-     gap:12px;
-     padding:15px 30px;
-     background:linear-gradient(135deg,#F5792A,#E85D04);
-     color:white;
-     font-size:17px;
-     font-weight:bold;
-     text-decoration:none;
-     border-radius:12px;
-     box-shadow:0 5px 20px rgba(245,121,42,0.3);
-     transition:0.3s;
-   ">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg"
-       width="27"
-       alt="Blender">
-  Download Blender
-  <span>↗</span>
+download:<a href="https://www.blender.org/download/" target="_blank">
+  <img src="https://img.shields.io/badge/Download-Blender-orange?style=for-the-badge&logo=blender&logoColor=white" alt="Download Blender">
 </a>
-
 blender 5.3.06
 ______________________________________________________________
 
