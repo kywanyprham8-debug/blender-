@@ -1,297 +1,183 @@
 
-<!-- ================================================== -->
-<!--                     HEADER                         -->
-<!-- ================================================== -->
-
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg"
-       width="115"
-       alt="Blender Logo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" width="115" alt="Blender Logo">
 </p>
 
 <h1 align="center">BLENDER</h1>
 
 <p align="center">
-  <b>Unlimited Creativity. One Powerful Tool.</b>
+  <b>The Free and Open Source 3D Creation Software</b>
 </p>
 
 <p align="center">
-  Professional 3D Creation Software
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/3D_Creation-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/Open_Source-239B56?style=flat">
-  <img src="https://img.shields.io/badge/Free-2878D0?style=flat">
+  <img src="https://img.shields.io/badge/VERSION-5.3.0-6C5CE7?style=flat-square">
+  <img src="https://img.shields.io/badge/LICENSE-GPL--3.0-00B894?style=flat-square">
+  <img src="https://img.shields.io/badge/STATUS-ACTIVE-0984E3?style=flat-square">
 </p>
 
 <p align="center">
   <a href="https://www.blender.org/">
-    <img src="https://img.shields.io/badge/Explore_Blender-EB6B24?style=for-the-badge&logo=blender&logoColor=white" alt="Explore Blender">
+    <img src="https://img.shields.io/badge/EXPLORE-BLENDER-orange?style=flat&logo=blender&logoColor=white" alt="Explore Blender">
   </a>
 </p>
 
-<br>
+---
+
+## ✦ About Blender
+
+**Blender** is a powerful, free, and open-source 3D creation suite.
+
+It supports the entire 3D pipeline, including modeling, sculpting, animation, rendering, visual effects, simulation, and video editing.
+
+Whether you are a beginner or a professional artist, Blender provides the tools to bring your creative ideas to life.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/3D_Modeling-8E44AD?style=flat">
+  <img src="https://img.shields.io/badge/Animation-2980B9?style=flat">
+  <img src="https://img.shields.io/badge/Rendering-16A085?style=flat">
+  <img src="https://img.shields.io/badge/Sculpting-E67E22?style=flat">
+  <img src="https://img.shields.io/badge/VFX-C0392B?style=flat">
+  <img src="https://img.shields.io/badge/Video_Editing-34495E?style=flat">
+</p>
 
 ---
 
-<!-- ================================================== -->
-<!--                       ABOUT                        -->
-<!-- ================================================== -->
+## ✦ Download Blender
 
-<h2 align="center">✦ About Blender</h2>
-
-<p align="center">
-  Blender is a powerful, free, and open-source 3D creation
-  software designed for artists, designers, animators,
-  and creative professionals.
-</p>
-
-<p align="center">
-  It provides professional tools for 3D modeling,
-  sculpting, animation, rendering, visual effects,
-  simulation, and video editing.
-</p>
-
-<p align="center">
-  From simple 3D objects to complex cinematic productions,
-  Blender helps you turn your imagination into reality.
-</p>
+<details open>
+<summary><b>🪟 Windows</b></summary>
 
 <br>
 
+**Blender 5.3.0 — Windows 64-bit**
+
+- Supported: Windows 10 and 11 (64-bit)
+- File type: MSI Installer
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Modeling-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/Sculpting-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/Animation-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/Rendering-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/VFX-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/Video_Editing-EB6B24?style=flat">
+  <a href="https://mirror.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-WINDOWS-2878D0?style=flat&logo=windows&logoColor=white" alt="Download for Windows">
+  </a>
 </p>
+
+</details>
+
+<details>
+<summary><b>🍎 macOS</b></summary>
 
 <br>
 
----
+**Blender 5.3.0 — Apple Silicon**
 
-<!-- ================================================== -->
-<!--                      DOWNLOAD                      -->
-<!-- ================================================== -->
-
-<h2 align="center">✦ Download Blender</h2>
+- Supported: Apple Silicon Macs
+- File type: DMG Installer
 
 <p align="center">
-  Get the latest official Blender release
-  for your operating system.
+  <a href="https://mirror.blender.org/release/Blender5.3/blender-5.3.0-macos-arm64.dmg">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-MACOS-555555?style=flat&logo=apple&logoColor=white" alt="Download for macOS">
+  </a>
 </p>
+
+</details>
+
+<details>
+<summary><b>🐧 Linux</b></summary>
+
+<br>
+
+**Blender 5.3.0 — Linux x64**
+
+- Supported: Linux 64-bit
+- File type: TAR.XZ Archive
+
+<p align="center">
+  <a href="https://mirror.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz">
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-LINUX-E67E22?style=flat&logo=linux&logoColor=white" alt="Download for Linux">
+  </a>
+</p>
+
+</details>
 
 <p align="center">
   <a href="https://www.blender.org/download/">
-    <img src="https://img.shields.io/badge/Download_Blender-Official_Download-EB6B24?style=for-the-badge&logo=blender&logoColor=white" alt="Download Blender">
+    <img src="https://img.shields.io/badge/OTHER_VERSIONS-View_All_Releases-6C5CE7?style=flat" alt="All Blender Releases">
   </a>
 </p>
-
-<br>
-
-<h3 align="center">Available Platforms</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://cdn.simpleicons.org/windows/0078D4" width="38" alt="Windows">
-      <br><br>
-      <b>Windows</b>
-      <br>
-      <sub>64-bit</sub>
-      <br><br>
-      <a href="https://www.blender.org/download/">
-        <img src="https://img.shields.io/badge/Download-0078D4?style=flat&logo=windows&logoColor=white" alt="Windows">
-      </a>
-    </td>
-
-    <td align="center" width="33%">
-      <img src="https://cdn.simpleicons.org/apple/999999" width="38" alt="Apple">
-      <br><br>
-      <b>macOS</b>
-      <br>
-      <sub>Apple Silicon / Intel*</sub>
-      <br><br>
-      <a href="https://www.blender.org/download/">
-        <img src="https://img.shields.io/badge/Download-333333?style=flat&logo=apple&logoColor=white" alt="macOS">
-      </a>
-    </td>
-
-    <td align="center" width="33%">
-      <img src="https://cdn.simpleicons.org/linux/FCC624" width="38" alt="Linux">
-      <br><br>
-      <b>Linux</b>
-      <br>
-      <sub>64-bit</sub>
-      <br><br>
-      <a href="https://www.blender.org/download/">
-        <img src="https://img.shields.io/badge/Download-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>*Intel Mac support depends on the Blender release.</sub>
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://www.blender.org/download/releases/">
-    <img src="https://img.shields.io/badge/All_Releases-View_Versions-555555?style=for-the-badge" alt="All Releases">
-  </a>
-  &nbsp;
-  <a href="https://www.blender.org/download/lts/">
-    <img src="https://img.shields.io/badge/LTS-Releases-2878D0?style=for-the-badge" alt="LTS Releases">
-  </a>
-</p>
-
-<br>
 
 ---
 
-<!-- ================================================== -->
-<!--                    INSTALLATION                    -->
-<!-- ================================================== -->
+## ✦ How to Install
 
-<h2 align="center">✦ How to Install</h2>
+<details>
+<summary><b>🪟 Install on Windows</b></summary>
+
+1. Download the Windows installer.
+2. Open the downloaded `.msi` file.
+3. Follow the installation instructions.
+4. Wait for the installation to finish.
+5. Launch Blender from the Start Menu.
+
+</details>
+
+<details>
+<summary><b>🍎 Install on macOS</b></summary>
+
+1. Download the macOS `.dmg` file.
+2. Open the downloaded file.
+3. Drag Blender into the Applications folder.
+4. Open Blender from Applications.
+
+</details>
+
+<details>
+<summary><b>🐧 Install on Linux</b></summary>
+
+1. Download the Linux `.tar.xz` archive.
+2. Extract the downloaded archive.
+3. Open the extracted folder.
+4. Run the `blender` executable.
+
+</details>
 
 <p align="center">
-  Select your operating system and follow the instructions.
-</p>
-
-<br>
-
-<details>
-  <summary><b>Windows Installation</b></summary>
-
-  <br>
-
-  1. Visit the official Blender download page.
-  2. Download the Windows installer.
-  3. Open the `.msi` file.
-  4. Follow the installation wizard.
-  5. Launch Blender from the Start Menu.
-
-  <br>
-
-  <p align="center">
-    <a href="https://www.blender.org/download/">
-      <img src="https://img.shields.io/badge/Windows_Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Download">
-    </a>
-  </p>
-
-</details>
-
-<br>
-
-<details>
-  <summary><b>macOS Installation</b></summary>
-
-  <br>
-
-  1. Visit the official Blender download page.
-  2. Select the correct Mac architecture.
-  3. Download the `.dmg` file.
-  4. Open the downloaded file.
-  5. Drag Blender into Applications.
-  6. Launch Blender.
-
-  <br>
-
-  <p align="center">
-    <a href="https://www.blender.org/download/">
-      <img src="https://img.shields.io/badge/macOS_Download-333333?style=for-the-badge&logo=apple&logoColor=white" alt="macOS Download">
-    </a>
-  </p>
-
-</details>
-
-<br>
-
-<details>
-  <summary><b>Linux Installation</b></summary>
-
-  <br>
-
-  1. Visit the official Blender download page.
-  2. Download the Linux `.tar.xz` archive.
-  3. Extract the archive.
-  4. Open the extracted folder.
-  5. Run the `blender` executable.
-
-  <br>
-
-  <p align="center">
-    <a href="https://www.blender.org/download/">
-      <img src="https://img.shields.io/badge/Linux_Download-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Download">
-    </a>
-  </p>
-
-</details>
-
-<br>
-
-<p align="center">
-  <a href="https://docs.blender.org/manual/en/latest/getting_started/installing/index.html">
-    <img src="https://img.shields.io/badge/Installation_Guide-Official_Documentation-555555?style=for-the-badge" alt="Installation Guide">
+  <a href="https://docs.blender.org/manual/en/latest/getting_started/installing/">
+    <img src="https://img.shields.io/badge/INSTALLATION-Official_Guide-00A884?style=flat" alt="Official Installation Guide">
   </a>
 </p>
-
-<br>
 
 ---
 
-<!-- ================================================== -->
-<!--                     DEVELOPER                      -->
-<!-- ================================================== -->
-
-<h2 align="center">✦ Developer</h2>
-
-<br>
+## ✦ Developer
 
 <p align="center">
-  <img src="https://github.com/praem.png"
-       width="110"
-       alt="Praem Profile Picture">
+  <img src="https://img.shields.io/badge/✦-P-7B2FF7?style=flat">
+  <img src="https://img.shields.io/badge/R-A-5B4BDB?style=flat">
+  <img src="https://img.shields.io/badge/E-M-2980D0?style=flat">
 </p>
 
-<h1 align="center">PRAEM</h1>
+<h2 align="center">PRAEM</h2>
 
 <p align="center">
-  <b>CREATOR  •  DEVELOPER  •  3D ENTHUSIAST</b>
+  <b>Developer · Creator · 3D Enthusiast</b>
 </p>
 
 <p align="center">
-  Building, exploring, and creating through technology.
+  <img src="https://img.shields.io/badge/CREATIVE-8E44AD?style=flat">
+  <img src="https://img.shields.io/badge/DEVELOPER-2980B9?style=flat">
+  <img src="https://img.shields.io/badge/BLENDER-ORANGE?style=flat&logo=blender&logoColor=white">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Creative_Developer-EB6B24?style=flat">
-  <img src="https://img.shields.io/badge/3D_Design-555555?style=flat">
-  <img src="https://img.shields.io/badge/Technology-2878D0?style=flat">
+  <i>Creating, learning, and building something new.</i>
 </p>
-
-<p align="center">
-  <a href="https://github.com/praem">
-    <img src="https://img.shields.io/badge/Follow_Praem-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow Praem">
-  </a>
-</p>
-
-<br>
 
 ---
 
 <p align="center">
-  <b>Made with creativity and passion.</b>
+  <b>Made with creativity by PRAEM</b>
 </p>
 
 <p align="center">
-  <sub>Blender is a registered trademark of the Blender Foundation.</sub>
+  <sub>Blender is free and open-source software.</sub>
 </p>
 
-<!-- ==================== END ========================== -->
